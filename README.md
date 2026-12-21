@@ -15,7 +15,7 @@ AI & Computer Vision Engineer with a biomedical background. I build ML/DL soluti
 
 
 ## 🛠️ Tech Stack
-- Python | MATLAB | C++ | SQL
+- Python | MATLAB
 - PyTorch | TensorFlow | OpenCV
 - Machine Learning | Deep Learning | Computer Vision
 
@@ -31,7 +31,7 @@ AI & Computer Vision Engineer with a biomedical background. I build ML/DL soluti
 
 | Role | Organization | Location | Period | Key Contributions |
 |------|-------------|----------|--------|-------------------|
-| **Head of Image Processing Team** | Fanavaran Teb Pishrafte Soshiant Co. | Isfahan, Iran | 07/2022 – 01/2025 | Developed an **AI-driven computer vision system** for fruit sorting (>500 kg/hour); designed ML-based pipelines for real-time detection, classification, and quality assessment |
+| **Computer Vision Engineer** | Fanavaran Teb Pishrafte Soshiant Co. | Isfahan, Iran | 07/2022 – 01/2025 | Developed an **AI-driven computer vision system** for fruit sorting (>500 kg/hour); designed ML-based pipelines for real-time detection, classification, and quality assessment |
 | **Medical Equipment Licensing Expert** | Food and Drug Administration | Isfahan, Iran | 01/2025 – 06/2025 | Evaluated medical devices against international standards; supported approval and production licensing |
 | **Research Assistant (Medical AI)** | Medical Image & Signal Processing Research Center | Isfahan, Iran | 09/2016 – 08/2023 | Developed ML/DL pipelines for OCT-based MS diagnosis; worked with multi-center datasets (Iran, Germany, USA); designed Ellipselet Transform for microscopy-based disease detection |
 | **Lecturer & Teaching Assistant** | Isfahan University of Medical Sciences | Isfahan, Iran | 09/2016 – 01/2024 | Taught Biomedical Image Processing, Signal Processing, MATLAB, and Engineering Mathematics (graduate level) |
@@ -56,13 +56,13 @@ Some of these technologies I use on a daily basis. Some of them I used to use a 
 
 | Category | Skills |
 |----------|--------|
-| **Programming** | Python, MATLAB, C++, SQL |
+| **Programming** | Python, MATLAB |
 | **Frameworks & Libraries** | TensorFlow, PyTorch, OpenCV, NumPy, Pandas, scikit-learn |
 | **Computer Vision** | Segmentation, Classification, Object Detection, Feature Extraction, Denoising |
 | **Deep Learning** | CNNs, Transfer Learning (ResNet, VGG), Autoencoders |
 | **Machine Learning** | SVM, Random Forest, PCA, ANN |
 | **Imaging** | OCT, MRI, X-ray, Microscopy, Industrial Vision (fruit sorting) |
-| **MLOps** | Version control (Git; GitHub, GitLab), CI/CD pipelines (GitHub Actions, GitLab CI/CD) | 
+| **MLOps** | Version control (Git; GitHub, GitLab) | 
 | **Model Interpretability** | Grad-CAM, Occlusion Sensitivity |
 | **Systems & Embedded Systems** |  Linux, Raspberry Pi |
 
